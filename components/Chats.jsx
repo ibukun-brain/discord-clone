@@ -6,7 +6,9 @@ import { Message, MessageWithUser } from "./Message";
 
 const Chats = () => {
   const { id: serverId, cid: channelId } = useParams();
+  console.log(serverId)
   const server = data.find((server) => server.id === serverId);
+  console.log(server)
   const channel = server.categories
     .map((category) => category.channels)
     .flat()
